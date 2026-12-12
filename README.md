@@ -35,3 +35,6 @@ Images are processed in the browser and are not uploaded to a GREY server.
 
 ## Build status
 The main branch is continuously built and deployed through GitHub Actions.
+
+## Enable the first deployment
+Before the first live deployment, open repository Settings → Pages → Build and deployment. Set Source to **GitHub Actions** and save. Then open Actions → Build and deploy GREY PWA → Run workflow on `main` (or push another commit). Later pushes deploy automatically.
