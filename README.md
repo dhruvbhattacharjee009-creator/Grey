@@ -32,3 +32,6 @@ The workflow in `.github/workflows/deploy.yml` builds and deploys the `dist` dir
 - Installable app shell with offline caching
 
 Images are processed in the browser and are not uploaded to a GREY server.
+
+## Build status
+The main branch is continuously built and deployed through GitHub Actions.
