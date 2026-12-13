@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#080d13">
-<meta name="description" content="AFTERLIGHT — The Last City. A cinematic 3D exploration game.">
+<meta name="theme-color" content="#101a20">
+<meta name="description" content="AFTERLIGHT — The Last City. Explore a rain-soaked, Seoul-inspired city after the blackout.">
 <title>AFTERLIGHT — The Last City</title>
 </head>
 <body>
 <div id="app">
-<div id="loading" class="loading-screen"><div class="loading-mark">A</div><div class="loading-title">AFTERLIGHT</div><div class="loading-sub">THE LAST CITY</div><div class="loading-track"><span></span></div><div class="loading-note">INITIALIZING CITY SYSTEMS</div></div>
+<div id="loading" class="loading-screen"><div class="loading-mark">A</div><div class="loading-title">AFTERLIGHT</div><div class="loading-sub">THE LAST CITY</div><div class="loading-track"><span></span></div><div class="loading-note">RESTORING EULJIRO DISTRICT</div></div>
 <section id="menu" class="screen menu-screen">
 <div class="menu-top"><span class="brand-mark">A</span><span class="menu-status"><i></i> CITY NETWORK OFFLINE</span></div>
 <div class="menu-copy"><div class="eyebrow">A STORY OF WHAT REMAINS</div><h1>AFTER<br><em>LIGHT</em></h1><p class="subtitle">THE LAST CITY</p><p class="intro">Forty-seven years without a sunrise.<br>One transmission could change everything.</p><button id="start-button" class="primary-button"><span>ENTER THE CITY</span><b>↗</b></button><div class="menu-foot"><span>AN INTERACTIVE EXPERIENCE</span><span>2097 / ELARION</span></div></div>
-<div class="menu-coordinates">35° 41' 22.1" N &nbsp; 139° 41' 30.4" E</div>
+<div class="menu-coordinates">37° 33' N &nbsp; 126° 59' E — EULJIRO</div>
 </section>
 <section id="hud" class="hud hidden">
-<div class="hud-top"><div class="location-block"><span class="hud-kicker">CURRENT LOCATION</span><strong>ELARION <small>— SECTOR 01</small></strong></div><div class="signal-block"><span class="signal-dot"></span><span>NO SIGNAL</span></div></div>
+<div class="hud-top"><div class="location-block"><span class="hud-kicker">CURRENT LOCATION</span><strong>EULJIRO <small>— OLD DOWNTOWN</small></strong></div><div class="signal-block"><span class="signal-dot"></span><span>WEAK SIGNAL</span></div></div>
 <div class="objective"><span class="objective-label">CURRENT OBJECTIVE</span><strong>Follow the transmission</strong><span class="objective-sub">Locate the source of the signal.</span></div>
-<div class="crosshair"><i></i><i></i></div><div class="interaction-hint" id="interaction-hint">SIGNAL SOURCE DETECTED</div>
+<div class="crosshair"><i></i><i></i></div><div class="interaction-hint" id="interaction-hint">SIGNAL SOURCE DETECTED · INTERACT</div>
 <div class="mobile-controls" id="mobile-controls"><div class="joystick" id="joystick"><div class="joystick-ring"></div><div class="joystick-knob" id="joystick-knob"></div></div><button id="interact-button" class="interact-button">INTERACT</button></div>
 <div class="desktop-hint">WASD MOVE <span>•</span> MOUSE LOOK <span>•</span> E INTERACT</div><button id="pause-button" class="pause-button" aria-label="Pause">Ⅱ</button>
 </section>
