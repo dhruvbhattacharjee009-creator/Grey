@@ -1,1 +1,31 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/><meta name="theme-color" content="#111110"/><meta name="description" content="GREY — a considered space for image making."/><link rel="icon" type="image/svg+xml" href="./grey-icon.svg"/><link rel="manifest" href="./manifest.webmanifest"/><title>GREY — Photo, reimagined.</title></head><body><div id="root"></div><script type="module" src="/src/main.tsx"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#080d13">
+<meta name="description" content="AFTERLIGHT — The Last City. A cinematic 3D exploration game.">
+<title>AFTERLIGHT — The Last City</title>
+</head>
+<body>
+<div id="app">
+<div id="loading" class="loading-screen"><div class="loading-mark">A</div><div class="loading-title">AFTERLIGHT</div><div class="loading-sub">THE LAST CITY</div><div class="loading-track"><span></span></div><div class="loading-note">INITIALIZING CITY SYSTEMS</div></div>
+<section id="menu" class="screen menu-screen">
+<div class="menu-top"><span class="brand-mark">A</span><span class="menu-status"><i></i> CITY NETWORK OFFLINE</span></div>
+<div class="menu-copy"><div class="eyebrow">A STORY OF WHAT REMAINS</div><h1>AFTER<br><em>LIGHT</em></h1><p class="subtitle">THE LAST CITY</p><p class="intro">Forty-seven years without a sunrise.<br>One transmission could change everything.</p><button id="start-button" class="primary-button"><span>ENTER THE CITY</span><b>↗</b></button><div class="menu-foot"><span>AN INTERACTIVE EXPERIENCE</span><span>2097 / ELARION</span></div></div>
+<div class="menu-coordinates">35° 41' 22.1" N &nbsp; 139° 41' 30.4" E</div>
+</section>
+<section id="hud" class="hud hidden">
+<div class="hud-top"><div class="location-block"><span class="hud-kicker">CURRENT LOCATION</span><strong>ELARION <small>— SECTOR 01</small></strong></div><div class="signal-block"><span class="signal-dot"></span><span>NO SIGNAL</span></div></div>
+<div class="objective"><span class="objective-label">CURRENT OBJECTIVE</span><strong>Follow the transmission</strong><span class="objective-sub">Locate the source of the signal.</span></div>
+<div class="crosshair"><i></i><i></i></div><div class="interaction-hint" id="interaction-hint">SIGNAL SOURCE DETECTED</div>
+<div class="mobile-controls" id="mobile-controls"><div class="joystick" id="joystick"><div class="joystick-ring"></div><div class="joystick-knob" id="joystick-knob"></div></div><button id="interact-button" class="interact-button">INTERACT</button></div>
+<div class="desktop-hint">WASD MOVE <span>•</span> MOUSE LOOK <span>•</span> E INTERACT</div><button id="pause-button" class="pause-button" aria-label="Pause">Ⅱ</button>
+</section>
+<section id="message-panel" class="message-panel hidden"><div class="message-line"></div><span class="message-label">INCOMING TRANSMISSION / 001</span><p>“If you're hearing this, the city has finally gone quiet.”</p><p class="message-secondary">“Find the tower. Do not trust the lights.”</p><button id="close-message">CONTINUE <b>→</b></button></section>
+<section id="pause-panel" class="screen pause-panel hidden"><div class="eyebrow">ELARION / SYSTEM PAUSED</div><h2>TAKE A<br><em>BREATH.</em></h2><button id="resume-button" class="primary-button"><span>RETURN TO CITY</span><b>↗</b></button><button id="restart-button" class="text-button">RESTART EXPERIENCE</button></section>
+<div id="error-panel" class="error-panel hidden">Your browser could not start the 3D scene. Please reload or try a browser with WebGL support.</div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

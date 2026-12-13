@@ -1,40 +1,49 @@
-# GREY — Photo, reimagined.
+# AFTERLIGHT — The Last City
 
-GREY is an installable, offline-capable photo editing PWA with a professional, Photoshop-inspired workspace.
+A mobile-first cinematic 3D exploration game set in Elarion, a city that has lived without a sunrise for 47 years.
 
-## Stack
-- React + TypeScript + Vite
-- Browser-based image processing and JPEG export
-- Web App Manifest + service worker
-- GitHub Actions + GitHub Pages
+## Current build: v0.1 — The Silent Transmission
 
-## Run locally
-```sh
+- Procedurally generated low-cost 3D city environment
+- First-person exploration
+- Mobile touch joystick and drag-to-look controls
+- Desktop WASD + mouse controls
+- Signal beacon and first story transmission
+- Pause and restart interfaces
+- Three.js + Vite
+
+## Development
+
+Requirements: Node.js 20.19+ or 22.12+.
+
+```bash
 npm install
 npm run dev
 ```
 
-## Build
-```sh
+Create a production build:
+
+```bash
 npm run build
+npm run preview
 ```
 
-## GitHub Pages
-The workflow in `.github/workflows/deploy.yml` builds and deploys the `dist` directory on pushes to `main`. In repository Settings → Pages, choose **GitHub Actions** as the deployment source.
+## Deployment
 
-## Current capabilities
-- Import local JPG, PNG and WebP images
-- Live exposure, contrast, highlights, shadows, temperature and saturation
-- Eight starting looks: Original, 35mm, Portra, Noir, Cinema, Afterglow, Slate and Flashback
-- Film grain and vignette preview/export
-- Undo, redo, reset, zoom and before/after comparison
-- High-resolution JPEG export
-- Installable app shell with offline caching
+Import this repository into Vercel. Framework preset: **Vite**. Build command: `npm run build`. Output directory: `dist`.
 
-Images are processed in the browser and are not uploaded to a GREY server.
+## Controls
 
-## Build status
-The main branch is continuously built and deployed through GitHub Actions.
+- Mobile: left virtual joystick to move; drag the right side of the screen to look; INTERACT to use nearby objects.
+- Desktop: WASD / arrow keys to move; mouse to look; E to interact; Escape to pause.
 
-## Enable the first deployment
-Before the first live deployment, open repository Settings → Pages → Build and deployment. Set Source to **GitHub Actions** and save. Then open Actions → Build and deploy GREY PWA → Run workflow on `main` (or push another commit). Later pushes deploy automatically.
+## Roadmap
+
+1. Playable foundation and city block
+2. Collision, interaction and exploration systems
+3. Story missions, dialogue and collectible memories
+4. Inventory, puzzles and save system
+5. Additional city districts
+6. Audio, lighting and performance polish
+
+AFTERLIGHT is an original fictional game project.
